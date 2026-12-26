@@ -1,0 +1,4 @@
+<resources>
+    <color name="row_even">#1E3A4C</color>
+    <color name="row_odd">#23402A</color>
+</resources>
